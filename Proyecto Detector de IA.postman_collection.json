@@ -1,0 +1,46 @@
+{
+  "info": {
+    "_postman_id": "a3feb0ac-09e1-4470-9cba-2e15ffb06dbf",
+    "name": "Proyecto Detector de IA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "37952106"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"text\": \"The cat sat on the mat. The cat sat on the mat. The cat sat on the mat. Furthermore, the integration of artificial intelligence is good. Artificial intelligence is helpful. Artificial intelligence is smart. In conclusion, the cat sat on the mat because artificial intelligence told the cat to sit on the mat\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:1933/v1/chat/analyze",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "1933",
+          "path": [
+            "v1",
+            "chat",
+            "analyze"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
